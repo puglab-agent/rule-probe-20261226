@@ -1,1 +1,1 @@
-from a ticket
+from both
